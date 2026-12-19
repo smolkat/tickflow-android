@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer ring track -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28"
+        android:strokeColor="#3322D3EE"
+        android:strokeWidth="6"
+        android:fillColor="#00000000" />
+    <!-- Active sweeping arc -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 31.48,67"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Crown top knob -->
+    <path
+        android:pathData="M48,20 L60,20"
+        android:strokeColor="#FF67E8F9"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Timer hand -->
+    <path
+        android:pathData="M54,54 L54,39"
+        android:strokeColor="#FFF8FAFC"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,54 L65,60"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Center hub -->
+    <path
+        android:pathData="M54,50.5 A3.5,3.5 0 1,1 53.99,50.5"
+        android:fillColor="#FFF8FAFC" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TickFlow</string>
+    <string name="notif_channel_running">Active Timers</string>
+    <string name="notif_channel_running_desc">Ongoing countdown timers, intervals, and stopwatch status</string>
+    <string name="notif_channel_alarm">Timer Alerts</string>
+    <string name="notif_channel_alarm_desc">High-priority alerts when a timer or interval finishes</string>
+</resources>
